@@ -1,0 +1,75 @@
+site_name: Agile Software Engineering - Project Work
+theme:
+  name: material
+  palette:
+    primary: deep orange
+    accent: indigo
+  custom_dir: docs/template-overrides
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.indexes
+    - navigation.tabs
+    - navigation.tabs.sticky
+
+nav:
+  - Java:
+    - index.md
+    - Introduction: ase/introduction-java.md
+    - Getting Started: ase/getting-started-java.md
+    - Simple Pre-Flop: ase/simple-pre-flop-java.md
+    - Play Entire Round: ase/play-entire-round-java.md
+    - Finish Game: ase/finish-game-java.md
+    - Check In Your Solution: ase/check-in-solution-java.md
+  - Node.js:
+    - Introduction: ase/introduction-nodejs.md
+    - Getting Started: ase/getting-started-nodejs.md
+    - Simple Pre-Flop: ase/simple-pre-flop-nodejs.md
+    - Play Entire Round: ase/play-entire-round-nodejs.md
+    - Finish Game: ase/finish-game-nodejs.md
+    - Check In Your Solution: ase/check-in-solution-nodejs.md
+  - Python:
+    - Introduction: ase/introduction-python.md
+    - Getting Started: ase/getting-started-python.md
+    - Simple Pre-Flop: ase/simple-pre-flop-python.md
+    - Play Entire Round: ase/play-entire-round-python.md
+    - Finish Game: ase/finish-game-python.md
+    - Check In Your Solution: ase/check-in-solution-python.md
+
+extra_css:
+  - card-styles.css
+  - styling.css
+
+plugins:
+  - search
+  - macros
+
+markdown_extensions:
+  - attr_list
+  - pymdownx.arithmatex
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.critic
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:materialx.emoji.twemoji
+      emoji_generator: !!python/name:materialx.emoji.to_svg
+  - pymdownx.inlinehilite
+  - pymdownx.magiclink
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tilde
+  - pymdownx.snippets:
+      base_path: "./docs"
+  - admonition
+  - codehilite:
+      linenums: true
+      guess_lang: false
+  - toc:
+     toc_depth: 3

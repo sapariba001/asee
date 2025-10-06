@@ -1,0 +1,10 @@
+version: "3"
+
+services:
+  mkdocs:
+    build:
+      context: .
+    volumes:
+      - ./:/docs
+    ports:
+      - 8000:8000
